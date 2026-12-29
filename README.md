@@ -166,39 +166,106 @@ git clone https://github.com/fukkun2705-commits/ComfyUI-H3-MV-FinalFit.git
 <a name="models"></a>
 ## 3. モデルのダウンロードと配置先
 
-ファイル名をクリックすると各ダウンロードページへ移動します。**使用している環境に対応する列のフォルダーへ配置してください。両方にコピーする必要はありません。**
+ファイル名をクリックすると各ダウンロードページへ移動します。各モデルの下に、環境別の配置先を記載しています。**使用している環境に対応するフォルダーにだけ配置してください。複数の場所にコピーする必要はありません。**
 
-- **通常のComfyUI（単体インストール・Portable版）**：`ComfyUI/models/` 以下に配置します。
 - **Stability Matrix（共有モデルを使用する場合）**：`Data/Models/` 以下の対応する共有フォルダーに配置します。共有モデルの保存先を別ドライブなどに設定している場合は、実際の共有モデルフォルダーに読み替えてください。
 - **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/` 以下に、通常のComfyUIと同じフォルダー構成で配置します。
+- **通常のComfyUI（単体インストール・Portable版）**：`ComfyUI/models/` 以下に配置します。
 
 `Data/Packages/ComfyUI/` の `ComfyUI` は使用中のパッケージ名です。複数のComfyUIをインストールしている場合は、実際に起動するパッケージのフォルダー名に読み替えてください。
 
-表に記載した標準フォルダーに配置します。モデル名ごとのサブフォルダーを作成する必要はありません。対応する標準フォルダーが存在しない場合に限り作成してください。
+各モデルの下に記載した標準フォルダーに配置します。モデル名ごとのサブフォルダーを作成する必要はありません。対応する標準フォルダーが存在しない場合に限り作成してください。
 
 ### 3-1. 基本生成用モデル
 
 Diffusion ModelはFusedモデルが既定です。通常のREF2VAモデルを使用する場合は、通常モデルも取得し、ワークフローのDiffusion Modelで切り替えます。両方のモデルを必ずダウンロードする必要はありません。
 
-| ファイル（ダウンロード先） | 通常のComfyUI | Stability Matrix（共有モデル利用時） | 用途 |
-| --- | --- | --- | --- |
-| [minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors](https://huggingface.co/MATLOWAI/minimax-h3-fused-turbo-int8-convrot/blob/main/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors) | `ComfyUI/models/diffusion_models/` | `Data/Models/DiffusionModels/` | REF2VA・Fused（既定） |
-| [minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors) | `ComfyUI/models/diffusion_models/` | `Data/Models/DiffusionModels/` | REF2VA・通常モデル（任意） |
-| [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors) | `ComfyUI/models/text_encoders/` | `Data/Models/TextEncoders/` | テキストエンコーダー |
-| [minimax_h3_sol_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_sol_vae_int8_convrot.safetensors) | `ComfyUI/models/vae/` | `Data/Models/VAE/` | 映像VAE |
-| [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_audio_vae_fp32.safetensors) | `ComfyUI/models/vae/` | `Data/Models/VAE/` | 音声VAE |
-| [MelBandRoformer_fp16.safetensors](https://huggingface.co/Kijai/MelBandRoFormer_comfy/blob/main/MelBandRoformer_fp16.safetensors) | `ComfyUI/models/diffusion_models/` | `Data/Models/DiffusionModels/` | ボーカル分離 |
+#### REF2VA・Fused（既定）
+
+[minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors](https://huggingface.co/MATLOWAI/minimax-h3-fused-turbo-int8-convrot/blob/main/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/DiffusionModels/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/diffusion_models/`
+- **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
+
+#### REF2VA・通常モデル（任意）
+
+[minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/DiffusionModels/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/diffusion_models/`
+- **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
+
+#### テキストエンコーダー
+
+[qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/TextEncoders/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/text_encoders/`
+- **通常のComfyUI**：`ComfyUI/models/text_encoders/`
+
+#### 映像VAE
+
+[minimax_h3_sol_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_sol_vae_int8_convrot.safetensors)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/VAE/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/vae/`
+- **通常のComfyUI**：`ComfyUI/models/vae/`
+
+#### 音声VAE
+
+[minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_audio_vae_fp32.safetensors)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/VAE/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/vae/`
+- **通常のComfyUI**：`ComfyUI/models/vae/`
+
+#### ボーカル分離
+
+[MelBandRoformer_fp16.safetensors](https://huggingface.co/Kijai/MelBandRoFormer_comfy/blob/main/MelBandRoformer_fp16.safetensors)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/DiffusionModels/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/diffusion_models/`
+- **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
 
 ### 3-2. 画質向上用モデル
 
-| ファイル（ダウンロード先） | 通常のComfyUI | Stability Matrix（共有モデル利用時） | 用途 |
-| --- | --- | --- | --- |
-| [minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors](https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/blob/main/minimax_h3_latent_upscaler_2d_conv_v1/minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors) | `ComfyUI/models/latent_upscale_models/` | `Data/Packages/ComfyUI/models/latent_upscale_models/`（※） | Latent Upscale |
-| [sam3.1_multiplex_fp16.safetensors](https://huggingface.co/Comfy-Org/sam3.1/blob/main/checkpoints/sam3.1_multiplex_fp16.safetensors) | `ComfyUI/models/checkpoints/` | `Data/Models/StableDiffusion/` | Face Refine用SAM3.1 |
-| [face_yolov8m.pt](https://huggingface.co/Bingsu/adetailer/blob/main/face_yolov8m.pt) | `ComfyUI/models/ultralytics/bbox/` | `Data/Models/Ultralytics/bbox/` | 顔検出 |
-| [person_yolov8m-seg.pt](https://huggingface.co/Bingsu/adetailer/blob/main/person_yolov8m-seg.pt) | `ComfyUI/models/ultralytics/segm/` | `Data/Models/Ultralytics/segm/` | 人物セグメンテーション |
+#### Latent Upscale（2Dモデル）
 
-※ **2D Latent Upscalerの配置先について**：Stability Matrixでは、使用するComfyUIパッケージ内の `models/latent_upscale_models/` に置く方法を基本とします。Configuration（設定ファイルによる共有）で `latent_upscale_models` の共有設定に対応している環境では、`Data/Models/LatentUpscaleModels/` も利用できます。共有設定の有無はパッケージの `extra_model_paths.yaml` で確認してください。
+[minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors](https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/blob/main/minimax_h3_latent_upscaler_2d_conv_v1/minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors)
+
+- **Stability Matrix（基本の配置先）**：`Data/Packages/ComfyUI/models/latent_upscale_models/`
+- **通常のComfyUI**：`ComfyUI/models/latent_upscale_models/`
+
+> **2D Latent Upscalerの配置先について（Stability Matrix）**
+>
+> 使用中のComfyUIパッケージ内の `models/latent_upscale_models/` に配置するのが基本です。共有モデル設定が分からない場合も、上記の基本の配置先に置いてください。
+>
+> Configuration（設定ファイルによる共有）で `latent_upscale_models` の共有設定に対応している環境では、`Data/Models/LatentUpscaleModels/` も利用できます。どちらか一方に配置し、ComfyUIを再起動してLatent Upscaleのモデル選択欄にファイル名が表示されることを確認してください。
+
+#### Face Refine用SAM3.1
+
+[sam3.1_multiplex_fp16.safetensors](https://huggingface.co/Comfy-Org/sam3.1/blob/main/checkpoints/sam3.1_multiplex_fp16.safetensors)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/StableDiffusion/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/checkpoints/`
+- **通常のComfyUI**：`ComfyUI/models/checkpoints/`
+
+#### 顔検出
+
+[face_yolov8m.pt](https://huggingface.co/Bingsu/adetailer/blob/main/face_yolov8m.pt)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/Ultralytics/bbox/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/ultralytics/bbox/`
+- **通常のComfyUI**：`ComfyUI/models/ultralytics/bbox/`
+
+#### 人物セグメンテーション
+
+[person_yolov8m-seg.pt](https://huggingface.co/Bingsu/adetailer/blob/main/person_yolov8m-seg.pt)
+
+- **Stability Matrix（共有モデル利用時）**：`Data/Models/Ultralytics/segm/`
+- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/ultralytics/segm/`
+- **通常のComfyUI**：`ComfyUI/models/ultralytics/segm/`
 
 Stability Matrixのモデル共有設定は、[公式の共有フォルダー解説](https://docs.lykos.ai/stability-matrix/advanced/shared-folders.html)を参照してください。共有モデルが表示されない場合は、パッケージのModel Sharing設定と実際のモデル保存先を確認します。
 
