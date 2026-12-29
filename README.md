@@ -283,7 +283,7 @@ ComfyUIを起動し、ダウンロードしたワークフローJSONを開きま
 
 ComfyUIを起動した状態で、ブラウザーで次のURLを開きます。
 
-[http://127.0.0.1:8188/h3-mv-scene-editor](http://127.0.0.1:8188/h3-mv-scene-editor)
+[http://127.0.0.1:8188/api/h3-mv-scene-editor](http://127.0.0.1:8188/api/h3-mv-scene-editor)
 
 ComfyUIのポート番号が8188以外の場合は置き換えてください。ComfyUI本体は閉じずに、別タブでScene Editorを使用します。
 
