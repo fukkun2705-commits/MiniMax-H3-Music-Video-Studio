@@ -168,9 +168,10 @@ git clone https://github.com/fukkun2705-commits/ComfyUI-H3-MV-FinalFit.git
 
 ファイル名をクリックすると各ダウンロードページへ移動します。各モデルの下に、環境別の配置先を記載しています。**使用している環境に対応するフォルダーにだけ配置してください。複数の場所にコピーする必要はありません。**
 
-- **Stability Matrix（共有モデルを使用する場合）**：`Data/Models/` 以下の対応する共有フォルダーに配置します。共有モデルの保存先を別ドライブなどに設定している場合は、実際の共有モデルフォルダーに読み替えてください。
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/` 以下に、通常のComfyUIと同じフォルダー構成で配置します。
+- **Stability Matrix**：共有モデルの利用を基本とし、`Data/Models/` 以下の対応する共有フォルダーに配置します。複数のComfyUI環境を使用する場合も、対応するモデルを共有することで同じファイルを環境ごとに導入する必要がなく、ディスク容量を節約できます。共有モデルの保存先を別ドライブなどに設定している場合は、実際の共有モデルフォルダーに読み替えてください。
 - **通常のComfyUI（単体インストール・Portable版）**：`ComfyUI/models/` 以下に配置します。
+
+※ Stability Matrixで共有モデルを使用しない設定にしている場合に限り、`Data/Packages/ComfyUI/models/` 以下へ、通常のComfyUIと同じフォルダー構成で配置してください。2D Latent Upscalerについては、モデル個別の説明を参照してください。
 
 `Data/Packages/ComfyUI/` の `ComfyUI` は使用中のパッケージ名です。複数のComfyUIをインストールしている場合は、実際に起動するパッケージのフォルダー名に読み替えてください。
 
@@ -184,48 +185,42 @@ Diffusion ModelはFusedモデルが既定です。通常のREF2VAモデルを使
 
 [minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors](https://huggingface.co/MATLOWAI/minimax-h3-fused-turbo-int8-convrot/blob/main/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/DiffusionModels/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/diffusion_models/`
+- **Stability Matrix（共有モデル）**：`Data/Models/DiffusionModels/`
 - **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
 
 #### REF2VA・通常モデル（任意）
 
 [minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/DiffusionModels/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/diffusion_models/`
+- **Stability Matrix（共有モデル）**：`Data/Models/DiffusionModels/`
 - **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
 
 #### テキストエンコーダー
 
 [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/TextEncoders/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/text_encoders/`
+- **Stability Matrix（共有モデル）**：`Data/Models/TextEncoders/`
 - **通常のComfyUI**：`ComfyUI/models/text_encoders/`
 
 #### 映像VAE
 
 [minimax_h3_sol_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_sol_vae_int8_convrot.safetensors)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/VAE/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/vae/`
+- **Stability Matrix（共有モデル）**：`Data/Models/VAE/`
 - **通常のComfyUI**：`ComfyUI/models/vae/`
 
 #### 音声VAE
 
 [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_audio_vae_fp32.safetensors)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/VAE/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/vae/`
+- **Stability Matrix（共有モデル）**：`Data/Models/VAE/`
 - **通常のComfyUI**：`ComfyUI/models/vae/`
 
 #### ボーカル分離
 
 [MelBandRoformer_fp16.safetensors](https://huggingface.co/Kijai/MelBandRoFormer_comfy/blob/main/MelBandRoformer_fp16.safetensors)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/DiffusionModels/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/diffusion_models/`
+- **Stability Matrix（共有モデル）**：`Data/Models/DiffusionModels/`
 - **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
 
 ### 3-2. 画質向上用モデル
@@ -247,24 +242,21 @@ Diffusion ModelはFusedモデルが既定です。通常のREF2VAモデルを使
 
 [sam3.1_multiplex_fp16.safetensors](https://huggingface.co/Comfy-Org/sam3.1/blob/main/checkpoints/sam3.1_multiplex_fp16.safetensors)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/StableDiffusion/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/checkpoints/`
+- **Stability Matrix（共有モデル）**：`Data/Models/StableDiffusion/`
 - **通常のComfyUI**：`ComfyUI/models/checkpoints/`
 
 #### 顔検出
 
 [face_yolov8m.pt](https://huggingface.co/Bingsu/adetailer/blob/main/face_yolov8m.pt)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/Ultralytics/bbox/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/ultralytics/bbox/`
+- **Stability Matrix（共有モデル）**：`Data/Models/Ultralytics/bbox/`
 - **通常のComfyUI**：`ComfyUI/models/ultralytics/bbox/`
 
 #### 人物セグメンテーション
 
 [person_yolov8m-seg.pt](https://huggingface.co/Bingsu/adetailer/blob/main/person_yolov8m-seg.pt)
 
-- **Stability Matrix（共有モデル利用時）**：`Data/Models/Ultralytics/segm/`
-- **Stability Matrix（共有モデルを使用しない場合）**：`Data/Packages/ComfyUI/models/ultralytics/segm/`
+- **Stability Matrix（共有モデル）**：`Data/Models/Ultralytics/segm/`
 - **通常のComfyUI**：`ComfyUI/models/ultralytics/segm/`
 
 Stability Matrixのモデル共有設定は、[公式の共有フォルダー解説](https://docs.lykos.ai/stability-matrix/advanced/shared-folders.html)を参照してください。共有モデルが表示されない場合は、パッケージのModel Sharing設定と実際のモデル保存先を確認します。
