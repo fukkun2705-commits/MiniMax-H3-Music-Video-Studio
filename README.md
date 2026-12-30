@@ -166,7 +166,7 @@ git clone https://github.com/fukkun2705-commits/ComfyUI-H3-MV-FinalFit.git
 <a name="models"></a>
 ## 3. モデルのダウンロードと配置先
 
-ファイル名をクリックすると各ダウンロードページへ移動します。各モデルの下に、環境別の配置先を記載しています。**使用している環境に対応するフォルダーにだけ配置してください。複数の場所にコピーする必要はありません。**
+ファイル名をクリックすると、モデルファイルのダウンロードが開始されます。各モデルの下に、環境別の配置先を記載しています。**使用している環境に対応するフォルダーにだけ配置してください。複数の場所にコピーする必要はありません。**
 
 - **Stability Matrix**：共有モデルの利用を基本とし、`Data/Models/` 以下の対応する共有フォルダーに配置します。複数のComfyUI環境を使用する場合も、対応するモデルを共有することで同じファイルを環境ごとに導入する必要がなく、ディスク容量を節約できます。共有モデルの保存先を別ドライブなどに設定している場合は、実際の共有モデルフォルダーに読み替えてください。
 - **通常のComfyUI（単体インストール・Portable版）**：`ComfyUI/models/` 以下に配置します。
@@ -183,42 +183,42 @@ Diffusion ModelはFusedモデルが既定です。通常のREF2VAモデルを使
 
 #### REF2VA・Fused（既定）
 
-[minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors](https://huggingface.co/MATLOWAI/minimax-h3-fused-turbo-int8-convrot/blob/main/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors)
+[minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors](https://huggingface.co/MATLOWAI/minimax-h3-fused-turbo-int8-convrot/resolve/main/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/DiffusionModels/`
 - **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
 
 #### REF2VA・通常モデル（任意）
 
-[minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors)
+[minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/DiffusionModels/`
 - **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
 
 #### テキストエンコーダー
 
-[qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors)
+[qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/TextEncoders/`
 - **通常のComfyUI**：`ComfyUI/models/text_encoders/`
 
 #### 映像VAE
 
-[minimax_h3_sol_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_sol_vae_int8_convrot.safetensors)
+[minimax_h3_sol_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_sol_vae_int8_convrot.safetensors?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/VAE/`
 - **通常のComfyUI**：`ComfyUI/models/vae/`
 
 #### 音声VAE
 
-[minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/blob/main/vae/minimax_h3_audio_vae_fp32.safetensors)
+[minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/VAE/`
 - **通常のComfyUI**：`ComfyUI/models/vae/`
 
 #### ボーカル分離
 
-[MelBandRoformer_fp16.safetensors](https://huggingface.co/Kijai/MelBandRoFormer_comfy/blob/main/MelBandRoformer_fp16.safetensors)
+[MelBandRoformer_fp16.safetensors](https://huggingface.co/Kijai/MelBandRoFormer_comfy/resolve/main/MelBandRoformer_fp16.safetensors?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/DiffusionModels/`
 - **通常のComfyUI**：`ComfyUI/models/diffusion_models/`
@@ -227,7 +227,7 @@ Diffusion ModelはFusedモデルが既定です。通常のREF2VAモデルを使
 
 #### Latent Upscale（2Dモデル）
 
-[minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors](https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/blob/main/minimax_h3_latent_upscaler_2d_conv_v1/minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors)
+[minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors](https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/resolve/main/minimax_h3_latent_upscaler_2d_conv_v1/minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors?download=true)
 
 - **Stability Matrix（基本の配置先）**：`Data/Packages/ComfyUI/models/latent_upscale_models/`
 - **通常のComfyUI**：`ComfyUI/models/latent_upscale_models/`
@@ -240,21 +240,21 @@ Diffusion ModelはFusedモデルが既定です。通常のREF2VAモデルを使
 
 #### Face Refine用SAM3.1
 
-[sam3.1_multiplex_fp16.safetensors](https://huggingface.co/Comfy-Org/sam3.1/blob/main/checkpoints/sam3.1_multiplex_fp16.safetensors)
+[sam3.1_multiplex_fp16.safetensors](https://huggingface.co/Comfy-Org/sam3.1/resolve/main/checkpoints/sam3.1_multiplex_fp16.safetensors?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/StableDiffusion/`
 - **通常のComfyUI**：`ComfyUI/models/checkpoints/`
 
 #### 顔検出
 
-[face_yolov8m.pt](https://huggingface.co/Bingsu/adetailer/blob/main/face_yolov8m.pt)
+[face_yolov8m.pt](https://huggingface.co/Bingsu/adetailer/resolve/main/face_yolov8m.pt?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/Ultralytics/bbox/`
 - **通常のComfyUI**：`ComfyUI/models/ultralytics/bbox/`
 
 #### 人物セグメンテーション
 
-[person_yolov8m-seg.pt](https://huggingface.co/Bingsu/adetailer/blob/main/person_yolov8m-seg.pt)
+[person_yolov8m-seg.pt](https://huggingface.co/Bingsu/adetailer/resolve/main/person_yolov8m-seg.pt?download=true)
 
 - **Stability Matrix（共有モデル）**：`Data/Models/Ultralytics/segm/`
 - **通常のComfyUI**：`ComfyUI/models/ultralytics/segm/`
